@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en" data-style="neon">
+<head>
+<meta charset="utf-8">
+<title>Welcome to my portfolio – Jaswanth Kumar Talagapu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#05080a;--sf:#0d1316;--ln:#1a2429;--tx:#e8eff0;--mu:#8a9a9e;--ac:#35f2a0;--ink:#04120b;--ac2:#35c8f2;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+[data-style=sunset]{--bg:#12061c;--sf:#1d0c2b;--ln:#33173f;--tx:#fbeaf3;--mu:#b996b1;--ac:#ff6b4a;--ink:#210804;--ac2:#ffc24a}
+[data-style=paper]{--bg:#f3efe6;--sf:#fffdf8;--ln:#d9d2c0;--tx:#16201c;--mu:#5d6a63;--ac:#0a7d4f;--ink:#f3efe6;--ac2:#1b5fd1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.65 Inter,system-ui,sans-serif;transition:background .5s,color .5s;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:Unbounded,"Segoe UI",system-ui,sans-serif;line-height:1.08;margin:0}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+#intro{position:fixed;inset:0;z-index:50;background:var(--ac);color:var(--ink);display:grid;place-content:center;text-align:center;gap:.15em;padding:0 5vw;font:800 clamp(30px,8vw,80px)/1.1 Unbounded,sans-serif;transition:transform .9s cubic-bezier(.77,0,.18,1)}
+#intro.go{transform:translateY(-100%)}
+#intro span{display:inline-block;animation:pop .7s both}
+#intro span:nth-child(2){animation-delay:.12s}
+@keyframes pop{from{transform:translateY(60%) rotate(8deg);opacity:0}}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 5vw;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--ln)}
+nav b{font:800 13px Unbounded,sans-serif}
+.gis{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.2}
+.gis svg{width:100%;height:100%}
+.gis .ct{animation:ct 40s ease-in-out infinite alternate}
+@keyframes ct{to{transform:translate(-40px,24px)}}
+.gis .pl{transform-box:fill-box;transform-origin:center;animation:pl 2.6s ease-out infinite}
+@keyframes pl{from{transform:scale(.4);opacity:1}to{transform:scale(3);opacity:0}}
+header,section,.mq,footer{position:relative;z-index:1}
+nav .l{display:flex;gap:22px;font-size:14px;color:var(--mu)}
+nav .l a{text-decoration:none}nav .l a:hover{color:var(--tx)}
+.btn{display:inline-block;background:var(--ac);color:var(--ink);font-weight:500;text-decoration:none;padding:11px 22px;border-radius:99px;font-size:14px;border:0;cursor:pointer;transition:transform .2s}
+.gh{display:inline-block;border:1px solid var(--ln);padding:10px 22px;border-radius:99px;font-size:14px;text-decoration:none}
+.hero{position:relative;min-height:92vh;display:grid;align-content:center;padding:8vh 5vw 14vh;overflow:hidden;--x:50%;--y:40%}
+.hero h1{font-size:clamp(40px,11vw,132px);font-weight:800;letter-spacing:-.02em}
+.hero h1 .w{display:block;overflow:hidden;padding-bottom:.08em}
+.hero h1 .w i{display:inline-block;font-style:normal;transform:translateY(105%);animation:up .9s cubic-bezier(.2,.8,.2,1) forwards}
+.hero h1 .w:nth-child(2){color:var(--ac)}
+@keyframes up{to{transform:none}}
+.role{font:500 clamp(16px,2.4vw,24px) Unbounded,sans-serif;margin:22px 0 10px;min-height:1.5em}
+.role u{text-decoration:none;color:var(--ac)}
+.role em{display:inline-block;width:.1em;height:1em;background:var(--ac);vertical-align:-.12em;margin-left:4px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.hero p{max-width:50ch;color:var(--mu);margin:0 0 28px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.map{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.map.dim{opacity:.12}
+.map.lit{-webkit-mask-image:radial-gradient(circle 240px at var(--x) var(--y),#000 0,rgba(0,0,0,.5) 55%,transparent);mask-image:radial-gradient(circle 240px at var(--x) var(--y),#000 0,rgba(0,0,0,.5) 55%,transparent)}
+.map path{stroke-dasharray:14 10;animation:flow 2.4s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-48}}
+.hero>*:not(.map){position:relative;z-index:1}
+.mq{border-block:1px solid var(--ln);overflow:hidden;white-space:nowrap;padding:16px 0;background:var(--sf)}
+.mq div{display:inline-block;animation:mq 28s linear infinite;font:500 18px Unbounded,sans-serif;color:var(--mu)}
+.mq b{color:var(--ac);margin:0 22px;font-weight:500}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:90px 5vw}
+.wrap{max-width:1080px;margin:0 auto}
+h2{font-size:clamp(28px,5vw,52px);font-weight:800;margin-bottom:36px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px}
+.st{border:1px solid var(--ln);border-radius:16px;padding:22px;background:var(--sf)}
+.st b{display:block;font:800 clamp(34px,5vw,52px) Unbounded,sans-serif;color:var(--ac)}
+.st span{color:var(--mu);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--sf);border:1px solid var(--ln);border-radius:18px;padding:26px;transition:transform .25s,border-color .25s;transform-style:preserve-3d}
+.card:hover{border-color:var(--ac)}
+.card h3{font-size:18px;margin-bottom:8px}
+.card p{margin:0;color:var(--mu)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips i{font-style:normal;font-size:13px;border:1px solid var(--ln);border-radius:99px;padding:3px 12px}
+.tl{position:relative;margin-left:8px;padding-left:30px}
+.tl::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--ln)}
+.tl .fill{position:absolute;left:0;top:0;width:2px;height:0;background:var(--ac)}
+.job{position:relative;padding-bottom:40px}
+.job::before{content:"";position:absolute;left:-37px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--ln);transition:.4s}
+.job.on::before{background:var(--ac);border-color:var(--ac);box-shadow:0 0 0 6px color-mix(in srgb,var(--ac) 25%,transparent)}
+.job small{color:var(--mu)}
+.job h3{font-size:19px;margin:4px 0 10px}
+.job ul{margin:0;padding-left:18px;color:var(--mu)}
+.job li{margin-bottom:6px}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}
+.rv.on{opacity:1;transform:none}
+.big{font:800 clamp(30px,7vw,84px)/1.05 Unbounded,sans-serif;max-width:14ch}
+.big span{color:var(--ac)}
+.contact{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+footer{padding:26px 5vw 90px;color:var(--mu);font-size:13px;border-top:1px solid var(--ln)}
+.sw{position:fixed;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:9;display:flex;gap:4px;padding:5px;background:color-mix(in srgb,var(--sf) 92%,transparent);border:1px solid var(--ln);border-radius:99px;backdrop-filter:blur(10px);box-shadow:0 8px 30px rgba(0,0,0,.35)}
+.sw button{border:0;background:none;color:var(--mu);font:500 13px Inter,sans-serif;padding:8px 14px;border-radius:99px;cursor:pointer}
+.sw button[aria-pressed=true]{background:var(--ac);color:var(--ink)}
+@media (max-width:760px){nav .l{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition-duration:.01s!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="intro" aria-hidden="true"><span>Welcome</span><span>to my portfolio</span></div>
+<div class="gis" aria-hidden="true"><svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice"><defs><pattern id="gr" width="80" height="80" patternUnits="userSpaceOnUse"><path d="M80 0H0V80" fill="none" stroke="var(--ac)" stroke-width=".6"/></pattern></defs><rect width="1200" height="800" fill="url(#gr)"/><g class="ct" fill="none" stroke="var(--ac)" stroke-width="1.2"><path id="c" d="M-100 620 C100 540 260 680 440 590 S720 470 920 560 S1180 640 1320 540"/><use href="#c" y="-70"/><use href="#c" y="-140"/><use href="#c" y="-210"/><use href="#c" y="-280"/><use href="#c" y="-350"/><use href="#c" y="-420"/><use href="#c" y="-490"/><use href="#c" y="70"/><use href="#c" y="140"/></g><g fill="none" stroke="var(--ac2)" stroke-width="1" stroke-dasharray="4 6"><path d="M120 120 L300 90 L360 200 L170 240Z"/><path d="M300 90 L480 110 L520 210 L360 200Z"/><path d="M860 640 L1040 610 L1100 720 L900 750Z"/><path d="M1040 610 L1160 600 L1180 700 L1100 720Z"/></g><g fill="var(--ac2)"><circle cx="360" cy="200" r="4"/><circle class="pl" cx="360" cy="200" r="10" fill="none" stroke="var(--ac2)"/><circle cx="1040" cy="610" r="4"/><circle class="pl" cx="1040" cy="610" r="10" fill="none" stroke="var(--ac2)" style="animation-delay:1.2s"/><text x="376" y="196" font-family="monospace" font-size="12">17.3850° N, 78.4867° E</text><text x="1056" y="606" font-family="monospace" font-size="12">Parcel 0482</text></g></svg></div>
+
+<nav><b>As Portfolio</b>
+<div class="l"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#collaborate">Contact</a></div>
+<a class="btn" href="#collaborate">Hire me</a></nav>
+
+<header class="hero" id="top">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="net" fill="none" stroke="var(--ac)" stroke-width="2">
+<path d="M0 520 L220 520 L300 440 L560 440 L640 360 L900 360 L980 280 L1200 280"/>
+<path d="M300 440 L300 640 L520 640"/><path d="M640 360 L640 120 L860 120"/><path d="M900 360 L900 560 L1200 560"/>
+<path d="M120 200 L360 200 L440 130 L520 130"/>
+<g fill="var(--ac2)" stroke="none"><circle cx="220" cy="520" r="6"/><circle cx="300" cy="440" r="6"/><circle cx="560" cy="440" r="6"/><circle cx="640" cy="360" r="6"/><circle cx="900" cy="360" r="6"/><circle cx="980" cy="280" r="6"/><circle cx="520" cy="640" r="6"/><circle cx="860" cy="120" r="6"/><circle cx="360" cy="200" r="6"/></g></g></defs></svg>
+<svg class="map dim" aria-hidden="true" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice"><use href="#net"/></svg>
+<svg class="map lit" aria-hidden="true" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice"><use href="#net"/></svg>
+<h1 aria-label="Jaswanth Kumar Talagapu"><span class="w"><i>Jaswanth</i></span><span class="w"><i style="animation-delay:.12s">Kumar</i></span><span class="w"><i style="animation-delay:.24s">Talagapu</i></span></h1>
+<div class="role" aria-live="off">I design <u id="ty"></u><em></em></div>
+<p>OSP and GIS engineer in Hyderabad. Fiber designs for AT&T and Lumen today, telecom design automation with Python and AI next.</p>
+<div class="cta"><a class="btn mag" href="#experience">See my work</a><a class="gh" href="#collaborate">Get in touch</a></div>
+</header>
+
+<div class="mq" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="about"><div class="wrap">
+<h2 class="rv">By the numbers</h2>
+<div class="stats">
+<div class="st rv"><b data-n="3" data-s="">0</b><span>years in OSP and GIS</span></div>
+<div class="st rv"><b data-n="500" data-s="+">0</b><span>miles of fiber routes optimised</span></div>
+<div class="st rv"><b data-n="100" data-s="+">0</b><span>design conflicts resolved</span></div>
+<div class="st rv"><b data-n="40" data-s="%">0</b><span>less manual review time</span></div>
+</div></div></section>
+
+<section id="skills" style="padding-top:0"><div class="wrap">
+<h2 class="rv">Skills</h2>
+<div class="grid">
+<div class="card rv"><h3>OSP design</h3><p>From first design to as-built.</p><div class="chips"><i>HLD</i><i>LLD</i><i>As-builts</i><i>Pole loading</i><i>FTTX</i></div></div>
+<div class="card rv"><h3>GIS and data</h3><p>Spatial extraction and validation.</p><div class="chips"><i>QGIS</i><i>PyQGIS</i><i>ArcGIS</i><i>LiDAR</i><i>SQL</i></div></div>
+<div class="card rv"><h3>Design tools</h3><p>Where the drawings get made.</p><div class="chips"><i>AutoCAD Map 3D</i><i>OMNI</i><i>O-Calc</i><i>Katapult Pro</i><i>Comsof</i></div></div>
+<div class="card rv"><h3>Automation</h3><p>The skills I'm growing now.</p><div class="chips"><i>Python</i><i>API integration</i><i>Git</i></div></div>
+</div></div></section>
+
+<section id="experience" style="padding-top:0"><div class="wrap">
+<h2 class="rv">Experience</h2>
+<div class="tl" id="tl"><div class="fill" id="fill"></div>
+<div class="job rv"><small>2021 – present · RMSI Pvt. Ltd.</small><h3>Assistant Engineer, OSP & GIS design</h3><ul><li>HLD and as-builts for AT&T and Lumen FTTX/PON projects.</li><li>Pole validation with field data, LiDAR and GIS.</li><li>QA/QC audits at 99%+ accuracy.</li></ul></div>
+<div class="job rv"><small>2019 – 2021 · Geosis Technologies</small><h3>Junior Engineer, GIS & CAD design</h3><ul><li>Mapped 1000+ miles of roadway assets for state DOT clients.</li><li>Designed tower and pole structures; led a team of 5.</li></ul></div>
+<div class="job rv"><small>2018 – 2019 · Vaisakhi Skypark</small><h3>Civil engineering intern</h3><ul><li>Site operations and project coordination.</li></ul></div>
+</div></div></section>
+
+<section id="collaborate" style="border-top:1px solid var(--ln)"><div class="wrap">
+<div class="big rv">Let's <span>collaborate</span></div>
+<div class="contact rv"><a class="btn mag" href="mailto:jaswanthkumar0999@gmail.com">Email me</a><a class="gh" href="https://linkedin.com/in/jaswanth-kumar-talagapu397a10264" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></section>
+<footer>© 2026 Jaswanth Kumar Talagapu</footer>
+
+<div class="sw" role="group" aria-label="Choose a look">
+<button data-s="neon" aria-pressed="true">Neon</button><button data-s="sunset" aria-pressed="false">Sunset</button><button data-s="paper" aria-pressed="false">Paper</button>
+</div>
+
+<script>
+(function(){
+var d=document,rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+setTimeout(function(){d.getElementById('intro').classList.add('go')},rm?0:1100);
+/* looks */
+var root=d.documentElement;
+function look(s){root.setAttribute('data-style',s);d.querySelectorAll('.sw button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.s===s)})}
+d.querySelectorAll('.sw button').forEach(function(b){b.onclick=function(){look(b.dataset.s)}});
+/* typing */
+var roles=['fiber networks.','as-built drawings.','pole validations.','GIS automation.','smarter OSP with AI.'],ty=d.getElementById('ty'),ri=0,ci=0,del=false;
+function tick(){var r=roles[ri];if(rm){ty.textContent=r;return}
+ty.textContent=r.slice(0,ci);
+if(!del&&ci<r.length){ci++;setTimeout(tick,70)}else if(!del){del=true;setTimeout(tick,1300)}else if(ci>0){ci--;setTimeout(tick,35)}else{del=false;ri=(ri+1)%roles.length;setTimeout(tick,250)}}
+setTimeout(tick,1500);
+/* marquee */
+var t='OMNI|AutoCAD Map 3D|QGIS|PyQGIS|ArcGIS|O-Calc|Katapult Pro|Comsof|Python|LiDAR|FTTX|NESC'.split('|'),h='';
+for(var k=0;k<2;k++)t.forEach(function(x){h+=x+'<b>✦</b>'});
+d.getElementById('mq').innerHTML=h;
+/* flashlight */
+var hero=d.querySelector('.hero');
+function set(x,y){hero.style.setProperty('--x',x+'px');hero.style.setProperty('--y',y+'px')}
+function mv(e){var r=hero.getBoundingClientRect();set(e.clientX-r.left,e.clientY-r.top)}
+hero.addEventListener('pointermove',mv);hero.addEventListener('pointerdown',mv);
+if(!rm){var id,st=performance.now();(function dr(n){var r=hero.getBoundingClientRect(),t=(n-st)/1500;set(r.width*(.5+.38*Math.sin(t)),r.height*(.5+.25*Math.sin(t*1.7)));id=requestAnimationFrame(dr)})(st);
+hero.addEventListener('pointermove',function(){cancelAnimationFrame(id)},{once:true})}
+/* reveal + counters + timeline */
+function count(el){var n=+el.dataset.n,s=el.dataset.s||'';if(rm){el.textContent=n+s;return}
+var a=performance.now();(function f(t){var p=Math.min((t-a)/1400,1);el.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)})(a)}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('on');var c=e.target.querySelector('[data-n]');if(c)count(c);io.unobserve(e.target)})},{threshold:.25});
+d.querySelectorAll('.rv').forEach(function(e){io.observe(e)});
+var tl=d.getElementById('tl'),fill=d.getElementById('fill');
+function prog(){var r=tl.getBoundingClientRect(),p=Math.max(0,Math.min(1,(innerHeight*.6-r.top)/r.height));fill.style.height=p*100+'%'}
+addEventListener('scroll',prog,{passive:true});prog();
+/* tilt + magnetic */
+if(!rm&&matchMedia('(hover:hover)').matches){
+d.querySelectorAll('.card').forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(700px) rotateY('+x*10+'deg) rotateX('+-y*10+'deg) translateY(-4px)'});c.addEventListener('pointerleave',function(){c.style.transform=''})});
+d.querySelectorAll('.mag').forEach(function(b){b.addEventListener('pointermove',function(e){var r=b.getBoundingClientRect();b.style.transform='translate('+(e.clientX-r.left-r.width/2)*.25+'px,'+(e.clientY-r.top-r.height/2)*.35+'px)'});b.addEventListener('pointerleave',function(){b.style.transform=''})})}
+})();
+</script>
+</body>
+</html>
